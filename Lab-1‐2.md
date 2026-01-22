@@ -54,7 +54,25 @@ Choose Create security group
 
 Enter a name for the new security group and a description
 
-<img width="621" height="130" alt="image" src="https://github.com/user-attachments/assets/a58ccf27-e84f-43db-89fa-afd95397728d" />
+<img width="623" height="199" alt="image" src="https://github.com/user-attachments/assets/ea76f34d-3c7e-409d-aaed-abcf9257c5ba" />
+
+In the VPC list, select your default VPC for the Region
+
+<img width="614" height="149" alt="image" src="https://github.com/user-attachments/assets/3d7102a9-f995-4cfb-81e8-41d16c23d618" />
+
+In the Inbound rules section, create the following rules (choose Add rule for each new rule):
+
+* Choose HTTP from the Type list, and make sure that Source is set to Anywhere
+
+* Choose HTTPS from the Type list, and make sure that Source is set to Anywhere 
+
+* Choose SSH from the Type list. In the Source box, choose My IP to automatically populate the field with the public IPv4 address of your local computer
+
+<img width="1384" height="325" alt="image" src="https://github.com/user-attachments/assets/c97b5660-8ee5-44bf-b03a-fde5b4b5c1c1" />
+
+Choose Create security group
+
+<img width="1403" height="310" alt="image" src="https://github.com/user-attachments/assets/8c7adccf-4716-4f8f-9dd1-e20689f2559f" />
 
 
 
