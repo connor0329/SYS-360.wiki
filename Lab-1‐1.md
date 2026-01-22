@@ -63,6 +63,13 @@ Change the permissions on the key to be read only
 
 * needs quotes around filenames with spaces
 
+Return to the AWS Management Console, and in the EC2 service, choose Instances.
+
+<img width="1394" height="281" alt="image" src="https://github.com/user-attachments/assets/64ca3b25-2ae5-4416-a9ce-c84d81ce5578" />
+
+* Check the box next to the instance you want to connect to
+
+
 
 
 
