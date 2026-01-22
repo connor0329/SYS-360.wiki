@@ -26,6 +26,16 @@ Use your name for the Name field under Name and tags
 
 Other Settings: Amazon Linux, t3.micro free tier, Default key pair (vockey)
 
+<img width="911" height="370" alt="image" src="https://github.com/user-attachments/assets/d713f21b-f8a4-4b4c-8dd3-863585276e06" />
+
+<img width="936" height="463" alt="image" src="https://github.com/user-attachments/assets/1ea7e9fe-a485-4d14-9e8c-90e41e60b65c" />
+
 Create new Security group that allows Inbound SSH for anywhere
+
+<img width="902" height="373" alt="image" src="https://github.com/user-attachments/assets/d304c710-7a63-44f7-b671-5b1575b74767" />
+
 Launch instance
+
+<img width="476" height="521" alt="image" src="https://github.com/user-attachments/assets/7c276eda-02fd-47e3-876f-7a0980ba0a12" />
+
 It will take a few minutes to initialize
