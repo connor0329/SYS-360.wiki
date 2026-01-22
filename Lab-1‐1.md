@@ -5,8 +5,8 @@
 
 An EC2 instance is a virtual server/computer running in Amazon's cloud that you can configure and access remotely. In AWS Academy Sandbox, it's a temporary virtual machine you use for hands-on practice that automatically shuts down when your lab session ends.
 
-* Search EC2 at top
-* Go to EC2 Dashboard
+Search EC2 at top
+Go to EC2 Dashboard
 
 <img width="754" height="337" alt="image" src="https://github.com/user-attachments/assets/416e3238-3ac8-47b9-823e-9023ea2bf612" />
 
