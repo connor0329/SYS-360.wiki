@@ -39,3 +39,32 @@ Launch instance
 <img width="476" height="521" alt="image" src="https://github.com/user-attachments/assets/7c276eda-02fd-47e3-876f-7a0980ba0a12" />
 
 It will take a few minutes to initialize
+
+
+## SSH to Instance (from Macbook)
+
+SSH'ing into an instance means using the SSH (Secure Shell) protocol to remotely connect to and control your EC2 virtual server through a command-line terminal. You use your private key file (.pem) to securely authenticate and access the Linux command line of your running EC2 instance, allowing you to manage it as if you were sitting at that computer.
+
+Choose the  AWS Details link 
+
+<img width="1095" height="61" alt="image" src="https://github.com/user-attachments/assets/f4f581bc-d52c-4f53-8fcd-b85708f3645e" />
+
+Choose the Download PEM button and save the labsuser.pem file.
+
+<img width="367" height="508" alt="image" src="https://github.com/user-attachments/assets/0ccfcfe6-a88a-47bb-a167-3493c79e66a4" />
+
+Open terminal, change directory `cd` to the directory where the .pem file was downloaded
+
+`cd Downloads`
+
+Change the permissions on the key to be read only
+
+`chmod 400 "AWS Academy Lab Leaner.pem"`
+
+* needs quotes around filenames with spaces
+
+
+
+
+
+
