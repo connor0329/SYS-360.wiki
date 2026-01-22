@@ -21,7 +21,11 @@ Click on Instances from the side menu
 <img width="1406" height="711" alt="image" src="https://github.com/user-attachments/assets/7bdca337-95ad-47ee-a365-843213bd1e76" />
 
 Use your name for the Name field under Name and tags
+
+<img width="937" height="163" alt="image" src="https://github.com/user-attachments/assets/6065433d-3a78-40fe-a8c9-7a8d1c32e60c" />
+
 Other Settings: Amazon Linux, t3.micro free tier, Default key pair (vockey)
+
 Create new Security group that allows Inbound SSH for anywhere
 Launch instance
 It will take a few minutes to initialize
