@@ -40,4 +40,25 @@ Use the following command to set the permissions of your private key file so tha
 `chmod 400 "EC2 Key Pair SYS360.pem"`
 
 
+## Create a security group
+
+Security groups act as a firewall for associated instances, controlling both inbound and outbound traffic at the instance level. We will add rules to a security group that enable us to connect to our instance from our own IP address using SSH. You can also add rules that allow inbound and outbound HTTP and HTTPS access from anywhere.
+
+In the navigation pane, choose Security Groups
+
+<img width="762" height="276" alt="image" src="https://github.com/user-attachments/assets/2791447c-7976-439b-b571-e0c0c6357f12" />
+
+Choose Create security group
+
+<img width="1172" height="211" alt="image" src="https://github.com/user-attachments/assets/ab278b09-e22a-45a9-8295-b3177ab29a1e" />
+
+Enter a name for the new security group and a description
+
+<img width="621" height="130" alt="image" src="https://github.com/user-attachments/assets/a58ccf27-e84f-43db-89fa-afd95397728d" />
+
+
+
+
+
+
 
