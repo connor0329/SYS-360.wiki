@@ -69,6 +69,14 @@ Return to the AWS Management Console, and in the EC2 service, choose Instances.
 
 * Check the box next to the instance you want to connect to
 
+In the Description tab, copy the IPv4 Public IP value.
+
+<img width="1167" height="254" alt="image" src="https://github.com/user-attachments/assets/bf270a98-24c3-4ab3-a357-6ccb7d4e1d26" />
+
+Return to the terminal window and run this command
+
+`ssh -i "AWS Academy Learner Lab.pem" ec2-user@44.223.47.119`
+
 
 
 
