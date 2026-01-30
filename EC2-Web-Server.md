@@ -45,4 +45,22 @@ sudo nano index.html
 
 Access by entering your public IP into web browser (54.89.198.220)
 
+## Create a new user on your instance and allow password SSH for that user
+
+### New User
+
+```bash
+sudo adduser connor
+sudo passwd connor
+sudo usermod -aG wheel connor
+```
+
+### Enable Password Authentication
+
+`sudo nano /etc/ssh/sshd_config`
+
+<img width="570" height="80" alt="image" src="https://github.com/user-attachments/assets/cee08dd0-4000-46af-950e-2c7d5bc2b838" />
+
+`sudo systemctl restart sshd`
+
 
