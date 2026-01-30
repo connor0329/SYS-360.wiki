@@ -44,5 +44,13 @@ Follow Steps from [How to](#add-user-1-to-the-s3-support-group)
 You have hired user-3 as your Amazon EC2 administrator, who manage your EC2 instances.
 
 
+## Sign-In and Test Users
+
+
+### Copy the Sign-in URL for IAM users in this account to a text editor
+
+<img width="1089" height="307" alt="image" src="https://github.com/user-attachments/assets/611053b0-3a64-4cb9-b368-a0330bcd7004" />
+
+### Paste the IAM users sign-in link into the incognito window
 
 
