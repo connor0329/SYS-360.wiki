@@ -28,7 +28,7 @@ IAM > User Groups > S3-Support > Add Users
 
 ### Add user-2 to the EC2-Support Group
 
-Follow the above steps
+Follow Steps from [How to](#add-user-1-to-the-s3-support-group)
 
 <img width="1102" height="549" alt="image" src="https://github.com/user-attachments/assets/8d7be5b0-de33-49c9-ae87-7db16e4ea4d5" />
 
@@ -42,4 +42,7 @@ Follow Steps from [How to](#add-user-1-to-the-s3-support-group)
 <img width="1111" height="551" alt="image" src="https://github.com/user-attachments/assets/1ed6db0b-b564-4a2b-9978-6526826a23df" />
  
 You have hired user-3 as your Amazon EC2 administrator, who manage your EC2 instances.
+
+
+
 
