@@ -3,3 +3,4 @@ Week 1
 
 Week 2    
 [[Getting Started with Amazon EC2]]
+[[EC2 Web Server]]
