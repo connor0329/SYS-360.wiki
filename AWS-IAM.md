@@ -51,6 +51,28 @@ You have hired user-3 as your Amazon EC2 administrator, who manage your EC2 inst
 
 <img width="1089" height="307" alt="image" src="https://github.com/user-attachments/assets/611053b0-3a64-4cb9-b368-a0330bcd7004" />
 
-### Paste the IAM users sign-in link into the incognito window
+Paste the IAM users sign-in link into an incognito window 
+
+### Sign in 
+
+IAM Username: `user-1`
+
+Password: `Lab-Password1`
+
+### What you **CAN** view vs **CANT**
+
+#### CAN
+
+<img width="1408" height="584" alt="image" src="https://github.com/user-attachments/assets/001106b8-f456-4260-bf03-36ffcf9f4262" />
+
+Since your user is part of the S3-Support Group in IAM, they have permission to view a list of Amazon S3 buckets and the contents
+
+#### CANT 
+
+<img width="1409" height="602" alt="image" src="https://github.com/user-attachments/assets/4c34e63f-0b7b-4e3b-acc2-77fd2819e08b" />
+
+You cannot see any instances. Instead, you see a message that states You are not authorized to perform this operation. This is because this user has not been granted any permissions to access Amazon EC2.
+
+
 
 
