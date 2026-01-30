@@ -3,5 +3,7 @@
 
 ## Launch an EC2 Instance 
 
-[[Lab 1-2]]
+Refer to Lab 1-2
+
+
 
