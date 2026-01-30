@@ -61,21 +61,50 @@ IAM Username: `user-1`
 
 Password: `Lab-Password1`
 
-### What you **CAN** view vs **CANT**
+#### What you **CAN** view vs **CANT**
 
-#### CAN
+**CAN**
 
 <img width="1408" height="584" alt="image" src="https://github.com/user-attachments/assets/001106b8-f456-4260-bf03-36ffcf9f4262" />
 
 Since your user is part of the S3-Support Group in IAM, they have permission to view a list of Amazon S3 buckets and the contents
 
-#### CANT 
+**CANT** 
 
 <img width="1409" height="602" alt="image" src="https://github.com/user-attachments/assets/4c34e63f-0b7b-4e3b-acc2-77fd2819e08b" />
 
 You cannot see any instances. Instead, you see a message that states You are not authorized to perform this operation. This is because this user has not been granted any permissions to access Amazon EC2.
 
 ### User-2
+
+This user has read-only access to Amazon EC2
+
+IAM Username: `user-2`
+
+Password: `Lab-Password2`
+
+#### What you can view 
+
+<img width="1408" height="304" alt="image" src="https://github.com/user-attachments/assets/43127894-f866-45c6-a5db-4c95fb6ee8db" />
+
+Can't actually modify, launch or terminate an instance but you can view them
+
+
+### User-3
+
+This user has view, start, and stop permissions for EC2 instances
+
+IAM Username: `user-2`
+
+Password: `Lab-Password2`
+
+<img width="1407" height="293" alt="image" src="https://github.com/user-attachments/assets/c5a2dee5-fe3d-42d0-8aea-8e5fa063b46b" />
+
+You now have the ability to stop an instance
+
+
+
+
 
 
 
