@@ -15,6 +15,7 @@ In the search box to the right of  Services, search for and choose IAM to open t
 
 <img width="941" height="174" alt="image" src="https://github.com/user-attachments/assets/f93ce396-b4fe-4ae6-86f0-412598c9b005" />
 
+
 ### Add user-1 to the S3-Support Group
 
 IAM > User Groups > S3-Support > Add Users 
@@ -23,4 +24,22 @@ IAM > User Groups > S3-Support > Add Users
 
 <img width="1121" height="550" alt="image" src="https://github.com/user-attachments/assets/48193d6e-8411-4b51-a983-a4718fd93f3e" />
 
+
+
+### Add user-2 to the EC2-Support Group
+
+Follow the above steps
+
+<img width="1102" height="549" alt="image" src="https://github.com/user-attachments/assets/8d7be5b0-de33-49c9-ae87-7db16e4ea4d5" />
+
+You have hired user-2 into a role where they will provide support for Amazon EC2.
+
+
+### Add user-3 to the EC2-Admin Group
+
+Follow Steps from [How to](#add-user-1-to-the-s3-support-group)
+
+<img width="1111" height="551" alt="image" src="https://github.com/user-attachments/assets/1ed6db0b-b564-4a2b-9978-6526826a23df" />
  
+You have hired user-3 as your Amazon EC2 administrator, who manage your EC2 instances.
+
