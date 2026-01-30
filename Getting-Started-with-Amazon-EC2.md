@@ -1,5 +1,6 @@
 # Lab
 
+In this We're launching a virtual Linux server on AWS, connecting to it remotely, and then shutting it down when we're done. The lab walks through starting up an EC2 instance, configuring it with the right security settings so we can access it, connecting to the server using SSH from our computer, and finally terminating the instance to avoid charges. 
 
 ## Launch an EC2 Instance 
 
