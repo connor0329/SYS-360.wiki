@@ -3,7 +3,7 @@
 
 ## Launch an EC2 Instance 
 
-Refer to Lab 1-2
+Refer to [[EC2 Instance]]
 
 
 ## SSH from your computer into the Instance
