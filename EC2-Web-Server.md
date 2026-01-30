@@ -64,3 +64,8 @@ sudo usermod -aG wheel connor
 `sudo systemctl restart sshd`
 
 
+### Test
+
+<img width="569" height="187" alt="image" src="https://github.com/user-attachments/assets/4f226f13-2350-4da5-ab42-130bf1475dc9" />
+
+
