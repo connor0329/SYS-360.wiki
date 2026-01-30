@@ -57,11 +57,15 @@ sudo usermod -aG wheel connor
 
 ### Enable Password Authentication
 
-`sudo nano /etc/ssh/sshd_config`
+```bash
+sudo nano /etc/ssh/sshd_config
+```
 
 <img width="570" height="80" alt="image" src="https://github.com/user-attachments/assets/cee08dd0-4000-46af-950e-2c7d5bc2b838" />
 
-`sudo systemctl restart sshd`
+```bash
+sudo systemctl restart sshd
+```
 
 
 ### Test
