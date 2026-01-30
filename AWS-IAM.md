@@ -53,7 +53,9 @@ You have hired user-3 as your Amazon EC2 administrator, who manage your EC2 inst
 
 Paste the IAM users sign-in link into an incognito window 
 
-### Sign in 
+### User-1 
+
+**This User has read only access to Amazon S3**
 
 IAM Username: `user-1`
 
@@ -73,6 +75,7 @@ Since your user is part of the S3-Support Group in IAM, they have permission to 
 
 You cannot see any instances. Instead, you see a message that states You are not authorized to perform this operation. This is because this user has not been granted any permissions to access Amazon EC2.
 
+### User-2
 
 
 
