@@ -39,5 +39,10 @@ sudo nano index.html
 <img width="569" height="262" alt="image" src="https://github.com/user-attachments/assets/726e4417-a32c-4deb-b0c3-baab7c767e3b" />
 
 
+### Access From your Machine
+
+<img width="487" height="219" alt="image" src="https://github.com/user-attachments/assets/eed1c3b7-98e6-4413-8fef-454f22ef6554" />
+
+Access by entering your public IP into web browser (54.89.198.220)
 
 
