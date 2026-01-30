@@ -3,4 +3,4 @@
 
 ## Launch an EC2 Instance 
 
-[[Lab 1-2]]
+[[Lab 1 2]]
