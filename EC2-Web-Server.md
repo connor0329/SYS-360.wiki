@@ -22,3 +22,22 @@ sudo systemctl enable httpd
 ```bash
 sudo systemctl status httpd
 ```
+
+## Creat a Custom Homepage 
+
+### Navigate to the web server's document root
+
+```bash
+cd /var/www/html
+```
+
+### Create your custom index.html file
+
+```bash
+sudo nano index.html 
+```
+<img width="569" height="262" alt="image" src="https://github.com/user-attachments/assets/726e4417-a32c-4deb-b0c3-baab7c767e3b" />
+
+
+
+
