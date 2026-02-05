@@ -94,5 +94,21 @@ You are going to use the two values to ssh
 You will need your private key, generated when making the key pair (Week2), that is you used when launching the instance
 
 ```bash
-ssh -i "EC2 Key Pair SYS360.pem" ec2-user@
+ssh -i "EC2 Key Pair SYS360.pem" ec2-user@ec2-54-82-45-114.compute-1.amazonaws.com
 ```
+
+## Terminating EC2 Instance
+
+```bash
+aws ec2 describe-instances | grep InstanceId
+```
+
+<img width="671" height="29" alt="image" src="https://github.com/user-attachments/assets/621a7c8e-cceb-4504-9364-4ed623ea41f9" />
+
+```bash
+aws ec2 terminate-instances --instance-ids i-07937ea4a51aa5dba
+```
+
+
+
+
