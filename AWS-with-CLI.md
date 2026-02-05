@@ -7,7 +7,7 @@ AWS CLI (Command Line Interface) is a unified tool that lets you manage and inte
 
 Refer to: [Install Guide](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
 
-##
+## Configure AWS CLI
 
 AWS CLI uses an API to work with AWS services.  For security, the API requires a valid:
 
