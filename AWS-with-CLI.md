@@ -16,3 +16,9 @@ AWS CLI uses an API to work with AWS services.  For security, the API requires a
 * Session Token (not always - but is required with AWS Educate accounts)
 
 **An API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate and exchange data with each other. It acts as an intermediary that lets one program request services or information from another program in a standardized way.**
+
+### Where to find the Keys and Token
+
+<img width="1126" height="449" alt="image" src="https://github.com/user-attachments/assets/e22d81af-a044-4a87-9690-fcbb37f3a61b" />
+
+### Config
