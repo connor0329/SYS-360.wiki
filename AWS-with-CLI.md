@@ -6,3 +6,13 @@
 AWS CLI (Command Line Interface) is a unified tool that lets you manage and interact with Amazon Web Services directly from your terminal or command prompt using text commands. It provides an alternative to the AWS web console for creating, configuring, and managing AWS resources through scripts and automation.
 
 Refer to: [Install Guide](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
+
+##
+
+AWS CLI uses an API to work with AWS services.  For security, the API requires a valid:
+
+* Access Key
+* Secret Key
+* Session Token (not always - but is required with AWS Educate accounts)
+
+**An API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate and exchange data with each other. It acts as an intermediary that lets one program request services or information from another program in a standardized way.**
