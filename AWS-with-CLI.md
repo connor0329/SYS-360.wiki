@@ -74,6 +74,7 @@ You will need to specify the specific image you want to launch (CentOS, Windows,
 Your are going to combine all of the above values to launch an instance 
 
 ```bash
-aws ec2 run-instances --image-id ami-0dba2cb6798deb6d8 --count 1 --instance-type t3.micro --key-name agoldstein-cc --security-groups Agoldstein-DefaultCC --region us-east-1
+aws ec2 run-instances --image-id ami-0532be01f26a3de55 --count 1 --instance-type t3.micro --key-name "SYS360 First EC2 Instance Key Pair" --security-groups Connor_SG_USnorth --region us-east-1
 ```
 
+## Connect to Instance
