@@ -35,3 +35,12 @@ nano credentials
 
 Paste the key and tokens you copied from the [above](#where-to-find-the-keys-and-token) step
 
+#### Region Info 
+
+```bash
+cd .aws
+nano config
+```
+
+<img width="178" height="50" alt="image" src="https://github.com/user-attachments/assets/96384171-35c5-457e-9b14-b0abac55d54a" />
+
