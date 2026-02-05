@@ -78,3 +78,21 @@ aws ec2 run-instances --image-id ami-0532be01f26a3de55 --count 1 --instance-type
 ```
 
 ## Connect to Instance
+
+To connect to your instance, you will need to Public IP or Public DNS name
+
+```bash
+aws ec2 describe-instances
+```
+
+<img width="655" height="467" alt="image" src="https://github.com/user-attachments/assets/9167151f-8fad-43f9-bc1b-1e3a8eaa43c9" />
+
+You are going to use the two values to ssh
+
+### SSH
+
+You will need your private key, generated when making the key pair (Week2), that is you used when launching the instance
+
+```bash
+ssh -i "EC2 Key Pair SYS360.pem" ec2-user@
+```
