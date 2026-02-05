@@ -44,3 +44,36 @@ nano config
 
 <img width="178" height="50" alt="image" src="https://github.com/user-attachments/assets/96384171-35c5-457e-9b14-b0abac55d54a" />
 
+
+## Launch an AWS Instance 
+
+To use the CLI, you will need some info regarding your AWS configuration.  Notably:
+
+* The name of your Key Pair
+* The name of your Security Group
+* The identifier of the AMI (image) that you want to launch
+
+### Key Pair and Security Group 
+
+#### Key Pair
+
+<img width="1205" height="179" alt="image" src="https://github.com/user-attachments/assets/56ad2041-c763-460d-8374-8dd809f4f7a8" />
+
+#### Security Group
+
+<img width="1226" height="227" alt="image" src="https://github.com/user-attachments/assets/3b1fc5ba-e766-4aca-9885-ada9cadca352" />
+
+### Find the AMI Identifier for the image you want to launch
+
+You will need to specify the specific image you want to launch (CentOS, Windows, Ubuntu...) using the AMI ID#
+
+<img width="920" height="493" alt="image" src="https://github.com/user-attachments/assets/344255ac-ed9d-45c9-9b84-b3a2321a736a" />
+
+### Put it all together to launch an instance
+
+Your are going to combine all of the above values to launch an instance 
+
+```bash
+aws ec2 run-instances --image-id ami-0dba2cb6798deb6d8 --count 1 --instance-type t3.micro --key-name agoldstein-cc --security-groups Agoldstein-DefaultCC --region us-east-1
+```
+
