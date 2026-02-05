@@ -6,5 +6,5 @@
 [[EC2 Web Server]]
 
 # Week 3
-[[AWS with CLI]]
+[[AWS with CLI]]   
 [[AWS CLI Linux and Windows]]
