@@ -21,4 +21,17 @@ AWS CLI uses an API to work with AWS services.  For security, the API requires a
 
 <img width="1126" height="449" alt="image" src="https://github.com/user-attachments/assets/e22d81af-a044-4a87-9690-fcbb37f3a61b" />
 
+These are only valid for 4 hours - so need to update the keys/token regularly
+
 ### Config
+
+#### AWS CLI to use Token and Keys
+
+```bash
+mkdir .aws
+cd .aws 
+nano credentials
+```
+
+Paste the key and tokens you copied from the [above](#where-to-find-the-keys-and-token) step
+
