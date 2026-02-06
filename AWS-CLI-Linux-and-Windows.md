@@ -58,3 +58,18 @@ aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" "
 
 <img width="1228" height="520" alt="image" src="https://github.com/user-attachments/assets/ba033b8e-7c27-4480-9d99-849c3b0b4d96" />
 
+#### In the RDP Client tab select "Get Password"
+
+<img width="1430" height="695" alt="image" src="https://github.com/user-attachments/assets/7c0eb912-b631-4425-bad6-d9e3903a6805" />
+
+#### Upload your Private Key
+
+<img width="737" height="344" alt="image" src="https://github.com/user-attachments/assets/cc5d3305-3774-417e-91ce-d958a8778f8c" />
+
+* Click Decrypt Password
+
+My Password: Z?llaOtFWgJ*dP!mi=kLr)VR)Ks.%6qC
+
+### Note the Public IP address
+
+<img width="1151" height="277" alt="image" src="https://github.com/user-attachments/assets/4fbb4eec-d7fe-4a49-b4a9-b9802395765a" />
