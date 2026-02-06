@@ -27,6 +27,34 @@ Refer to [AWS CLI Documentation](#https://docs.aws.amazon.com/cli/latest/referen
 aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" --query "Reservations[*].Instances[*].InstanceId"
 ```
 
+<img width="1186" height="118" alt="image" src="https://github.com/user-attachments/assets/03aea736-b4e1-4ee4-b5e2-6ad438301e1f" />
+
 `--filter`: Use the syntax `"Name=attribute-name,Values=value1,value2"` to filter results, where the attribute name comes from AWS documentation (like "instance-state-name" or "tag:Name"). You can add multiple filters by repeating the --filters flag or separating them with spaces.
 
 `--query`: Use JMESPath syntax to navigate the JSON structure, like `"Reservations[*].Instances[*].InstanceId"` where `[*]` means "all items in this array" and dots navigate into nested objects. You're specifying the exact path through the JSON to extract just the data you want.
+
+### Output the instance-ids and public IP address of running instances 
+
+```bash
+aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" --query "Reservations[*].Instances[*].[InstanceId,PublicIpAddress]"
+```
+
+<img width="1314" height="185" alt="image" src="https://github.com/user-attachments/assets/b6cc2893-d111-4ff8-af4b-9df37451681f" />
+
+### Output the instance-ids and public IP address of only Windows, running instances 
+
+```bash
+aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" "Name=platform,Values=windows" --query "Reservations[*].Instances[*].[InstanceId,PublicIpAddress]"
+```
+
+<img width="1455" height="115" alt="image" src="https://github.com/user-attachments/assets/415b7973-7623-4fdf-93b4-895cad8f63e1" />
+
+
+## Use RDP to Connect to your Windows Instance
+
+### Get the Admin Password
+
+#### Select Connect from your Windows Instance on the dashboard 
+
+<img width="1228" height="520" alt="image" src="https://github.com/user-attachments/assets/ba033b8e-7c27-4480-9d99-849c3b0b4d96" />
+
