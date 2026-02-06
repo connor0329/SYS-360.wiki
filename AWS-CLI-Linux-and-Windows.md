@@ -82,8 +82,6 @@ Click the `+` icon in devices > Add PC
 
 <img width="474" height="537" alt="image" src="https://github.com/user-attachments/assets/91b845d2-bb53-4c25-9c02-2a0dd9e6749c" />
 
-<img width="443" height="236" alt="image" src="https://github.com/user-attachments/assets/ce5eb5cc-7af7-4fb5-9bae-56920cdf5399" />
-
 #### Expected Output 
 
 <img width="473" height="331" alt="image" src="https://github.com/user-attachments/assets/ced6136b-a713-4bab-bb70-4d327e7184c6" />
