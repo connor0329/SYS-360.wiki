@@ -68,8 +68,26 @@ aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" "
 
 * Click Decrypt Password
 
-My Password: Z?llaOtFWgJ*dP!mi=kLr)VR)Ks.%6qC
-
 ### Note the Public IP address
 
 <img width="1151" height="277" alt="image" src="https://github.com/user-attachments/assets/4fbb4eec-d7fe-4a49-b4a9-b9802395765a" />
+
+### Connect Using Windows Remote Desktop
+
+#### ADD PC
+
+Click the `+` icon in devices > Add PC
+
+**Configure as such**
+
+<img width="474" height="537" alt="image" src="https://github.com/user-attachments/assets/91b845d2-bb53-4c25-9c02-2a0dd9e6749c" />
+
+<img width="443" height="236" alt="image" src="https://github.com/user-attachments/assets/ce5eb5cc-7af7-4fb5-9bae-56920cdf5399" />
+
+#### Expected Output 
+
+<img width="473" height="331" alt="image" src="https://github.com/user-attachments/assets/ced6136b-a713-4bab-bb70-4d327e7184c6" />
+
+### Edit your Inbound Rules for your Security Group to allowd RDP (port 3389)
+
+<img width="1409" height="107" alt="image" src="https://github.com/user-attachments/assets/04ea037a-3a58-4956-a803-7272f370902c" />
