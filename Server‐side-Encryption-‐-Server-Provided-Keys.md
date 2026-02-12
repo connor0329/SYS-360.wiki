@@ -45,9 +45,15 @@ A customer managed key in **KMS** is an encryption key that you create and contr
 
 ## Use native S3 SSE (S3 Master Key) to protect a file in S3 Bucket
 
-Amazon's S3 service will automatically encrypt the file in your bucket using a key Amazon creates and manages enteirely by Amazon
+Amazon's S3 service will automatically encrypt the file in your bucket using a key Amazon creates and manages entirely by Amazon
 
-**Select you're already created s3 bucket > Upload file**
+**Select you're already created s3 bucket > Upload file > Properties**
+
+<img width="1437" height="434" alt="image" src="https://github.com/user-attachments/assets/afab0265-e6de-4bc2-beb3-ca49ca5e7dab" />
+
+
+
+
 
 
 
