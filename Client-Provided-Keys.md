@@ -27,4 +27,20 @@ This will output three values: **salt**, **key**, and **iv**
 > [!NOTE]
 Save the **Key** to a file in a safe place for later use
 
+## Copy a file from your computer to S3 bucket using Server-Side Encryption (SSE) with a Client key
+
+**To upload:**
+
+```bash
+aws s3 cp /path/to/your/file s3://your-bucket-name/ --sse-c --sse-c-key your-key-value
+```
+
+* `-sse-c` says you want to use client side encryption 
+
+### In the S3 Console, view the properties of the file you uploaded
+
+<img width="1147" height="234" alt="image" src="https://github.com/user-attachments/assets/b06cd517-becb-4630-a3db-0f3b2ce24014" />
+
+
+
 
