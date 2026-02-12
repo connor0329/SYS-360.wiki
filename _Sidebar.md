@@ -11,4 +11,4 @@
 [[AWS CLI Linux and Windows]]
 
 # Week 4
-[[Server-side Encryption - Server Provided Keys]]
+[[Server side Encryption (Server Provided Keys)]]
