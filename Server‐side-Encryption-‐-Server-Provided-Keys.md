@@ -35,6 +35,19 @@ A customer managed key in **KMS** is an encryption key that you create and contr
 
 <img width="1145" height="375" alt="image" src="https://github.com/user-attachments/assets/d23726a8-a110-4a8c-8a93-298738ef35f8" />
 
+* **vocareum:** The main administrative role that runs your AWS Academy Learner Lab environment and needs access to manage your key for lab operations
+* **voclabs:** A secondary lab role that handles various lab functions and needs permission to work with your encryption key during lab activities
+* **vocareum-eventbridge:** Allows automated event-based actions in the lab (like scheduled tasks or triggered processes) to use your key when needed
+
+**Add the same roles for Key Permissions**
+
+<img width="1176" height="457" alt="image" src="https://github.com/user-attachments/assets/099ccd91-5669-4b87-a13a-8ffc3ff7885e" />
+
+## Use native S3 SSE (S3 Master Key) to protect a file in S3 Bucket
+
+Amazon's S3 service will automatically encrypt the file in your bucket using a key Amazon creates and manages enteirely by Amazon
+
+**Select you're already created s3 bucket > Upload file**
 
 
 
