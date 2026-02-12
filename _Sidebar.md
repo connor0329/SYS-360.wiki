@@ -3,7 +3,7 @@
 
 # Week 2    
 [[Getting Started with Amazon EC2]]   
-[[EC2 Web Server]]
+[[EC2 Web Server]]   
 [[AWS IAM]]
 
 # Week 3
