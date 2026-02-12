@@ -16,9 +16,9 @@ brew install openssl   # For MAC
 openssl enc -aes-128-cbc -k secret -P
 ```
 
-This will output three values: salt, key, and iv
+This will output three values: **salt**, **key**, and **iv((
 
-**Salt:**  Random data mixed with your password ("secret") to make the key generation more secure and harder to crack.  
+`Salt:` Random data mixed with your password ("secret") to make the key generation more secure and harder to crack.  
 
 **Key:** The actual encryption key you'll use to encrypt and decrypt your file—this is what you need to save and provide to AWS   
 
