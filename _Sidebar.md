@@ -4,7 +4,11 @@
 # Week 2    
 [[Getting Started with Amazon EC2]]   
 [[EC2 Web Server]]
+[[AWS IAM]]
 
 # Week 3
 [[AWS with CLI]]   
 [[AWS CLI Linux and Windows]]
+
+# Week 4
+[[Server-side Encryption - Server Provided Keys]]
