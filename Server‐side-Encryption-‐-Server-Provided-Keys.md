@@ -20,13 +20,13 @@ Select the bucket > Upload > Add files > Upload
 
 A customer managed key in **KMS** is an encryption key that you create and control yourself through Amazon's **key management service**, giving you the ability to set usage policies, revoke access, and decide who can use it. Amazon still stores and has access to this key (unlike client-side encryption where only you have the key), but you have much more control over it compared to Amazon just managing everything automatically.
 
-## Steps
+### Steps
 
-### Access
+#### Access
 
 <img width="712" height="132" alt="image" src="https://github.com/user-attachments/assets/9d89994e-0de9-40c2-915a-e710760bca20" />
 
-### Creating the Key
+#### Creating the Key
 
 * Create a key > Key Type: Symmetric > Key Usage: Encrypt and Decrypt > Next
 * Add an Alias > Next
