@@ -41,6 +41,26 @@ aws s3 cp /path/to/your/file s3://your-bucket-name/ --sse-c --sse-c-key your-key
 
 <img width="1147" height="234" alt="image" src="https://github.com/user-attachments/assets/b06cd517-becb-4630-a3db-0f3b2ce24014" />
 
+You should see an error under encryption settings as AWS does not have the key
+
+## Now download one of the files (used server-side encryption) we uploaded in the previous lab
+
+**To: Download**
+
+```bash
+aws s3 cp s3://your-bucket-name/filename /path/where/to/save
+```
+It should work as you have permission to the file and AWS has the decryption key
+
+## Download the file you just uploaded using your key
+
+```bash
+aws s3 cp s3://your-bucket-name/filename /path/where/to/save --sse-c --sse-c-key your-key-value
+```
+
+
+
+
 
 
 
