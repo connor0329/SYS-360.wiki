@@ -11,3 +11,17 @@ Keep all selections default
 <img width="940" height="186" alt="image" src="https://github.com/user-attachments/assets/5d75a692-da89-4d02-809c-454f16eda708" />
 
 **Cloud Service managed keys:** The storage service (e.g. S3) creates and manages the keys used for encryption. The client has no control over the keys - but they are assured that their data is encrypted at rest. This is now the default for S3
+
+### Upload a small file
+
+Select the bucket > Upload > Add files > Upload
+
+## Create a Customer Managed Key in KMS
+
+A customer managed key in **KMS** is an encryption key that you create and control yourself through Amazon's **key management service**, giving you the ability to set usage policies, revoke access, and decide who can use it. Amazon still stores and has access to this key (unlike client-side encryption where only you have the key), but you have much more control over it compared to Amazon just managing everything automatically.
+
+<img width="712" height="132" alt="image" src="https://github.com/user-attachments/assets/9d89994e-0de9-40c2-915a-e710760bca20" />
+
+Create a key > Key Type: Symmetric > Key Usage: Encrypt and Decrypt
+
+
