@@ -41,6 +41,7 @@ df -h
 
 <img width="473" height="166" alt="image" src="https://github.com/user-attachments/assets/38aa016d-7974-4210-b587-44fb3113e1ca" />
 
+> [!NOTE]
 The output shows that the original 8GB /dev/xvda1 disk volume mounted at / which indicates that it is the root volume. It hosts the Linux operating system of the EC2 instance. 
 
 The 1GB other volume that you attached to the Lab instance is not listed, because you have not yet created a file system on it or mounted the disk. Those actions are necessary so that Linux operating system can make use of the new storage space. You will take those actions next.
