@@ -45,3 +45,13 @@ df -h
 The output shows that the original 8GB /dev/xvda1 disk volume mounted at / which indicates that it is the root volume. It hosts the Linux operating system of the EC2 instance. 
 
 The 1GB other volume that you attached to the Lab instance is not listed, because you have not yet created a file system on it or mounted the disk. Those actions are necessary so that Linux operating system can make use of the new storage space. You will take those actions next.
+
+### Create an ext3 file system on the new volume
+
+```bash
+sudo mkfs -t ext3 /dev/sdf
+```
+
+* `mkfs:` "make file system" - it's the Linux command that formats a disk so it's ready to store files, like formatting a USB drive on Windows
+* `-t ext3:` A type of file system format for Linux (like NTFS or FAT32 on Windows) that determines how data is organized and stored on the disk
+
