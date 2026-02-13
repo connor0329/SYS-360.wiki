@@ -26,4 +26,17 @@ EC2 > Volumes > Create volume
 <img width="1421" height="464" alt="image" src="https://github.com/user-attachments/assets/ff7e90f6-bbe5-4010-8df8-9f47d5bbae52" />
 
 
+## Connect to your Instance "Lab"
 
+<img width="1231" height="250" alt="image" src="https://github.com/user-attachments/assets/7a613ff4-8ddd-4918-ae0a-dddbdfb2405d" />
+
+
+## Create and Configure your File System
+
+### View the available storage on your Instance 
+
+```bash
+df -h
+```
+
+<img width="473" height="166" alt="image" src="https://github.com/user-attachments/assets/38aa016d-7974-4210-b587-44fb3113e1ca" />
