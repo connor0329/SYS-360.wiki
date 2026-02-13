@@ -99,5 +99,29 @@ If you ever wish to retrieve data stored in a snapshot, you can Restore the snap
 
 <img width="1220" height="231" alt="image" src="https://github.com/user-attachments/assets/227b5560-b42f-44c7-b4a5-0a97e5d6802b" />
 
+<img width="1427" height="238" alt="image" src="https://github.com/user-attachments/assets/9086076b-c38e-4e31-9a43-b049e90aeefd" />
+
+## Attach the Restored Volume to Your EC2 Instance
+
+<img width="1227" height="404" alt="image" src="https://github.com/user-attachments/assets/fd1c3b48-bdcd-4c45-921c-ea3d434c4fa7" />
+
+<img width="1424" height="519" alt="image" src="https://github.com/user-attachments/assets/4f4de4ed-a4b4-42f0-a5c7-0eb82f6922db" />
+
+## Mount the Restored Volume
+
+### Create a directory for mounting the new storage volume
+
+```bash
+sudo mkdir /mnt/data-store2
+```
+
+### Mount the new Volume
+
+```bash
+sudo mount /dev/sdg /mnt/data-store2
+```
+
+Should see file.txt saved from the above snapshot
+
 
 
