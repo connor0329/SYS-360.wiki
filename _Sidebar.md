@@ -12,4 +12,7 @@
 
 # Week 4
 [[Server side Encryption (Server Provided Keys)]]
-[[Client Provided Keys]]
+[[Client Provided Keys]]   
+[[Working with EBS]]
+
+# Week 5
