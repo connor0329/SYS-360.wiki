@@ -55,3 +55,23 @@ sudo mkfs -t ext3 /dev/sdf
 * `mkfs:` "make file system" - it's the Linux command that formats a disk so it's ready to store files, like formatting a USB drive on Windows
 * `-t ext3:` A type of file system format for Linux (like NTFS or FAT32 on Windows) that determines how data is organized and stored on the disk
 
+### Create a directory for mounting the new storage volume
+
+```bash
+sudo mkdir /mnt/data-store
+```
+
+### Mount the new volume
+
+```bash
+sudo mount /dev/sdf /mnt/data-store
+```
+
+**To configure the Linux instance to mount this volume whenever the instance is started, you will need to add a line to /etc/fstab. Run the command below to accomplish that:**
+
+```bash
+echo "/dev/sdf   /mnt/data-store ext3 defaults,noatime 1 2" | sudo tee -a /etc/fstab
+```
+
+
+
