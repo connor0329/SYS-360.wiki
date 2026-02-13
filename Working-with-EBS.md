@@ -19,4 +19,11 @@ EC2 > Volumes > Create volume
 
 <img width="1425" height="235" alt="image" src="https://github.com/user-attachments/assets/5f5af536-c1b7-417a-a105-8e9bb830b0bc" />
 
+## Attach the Volume to an Instance
+
+<img width="1335" height="401" alt="image" src="https://github.com/user-attachments/assets/d0a594f8-5b5c-47aa-a695-bedccb23a028" />
+
+<img width="1421" height="464" alt="image" src="https://github.com/user-attachments/assets/ff7e90f6-bbe5-4010-8df8-9f47d5bbae52" />
+
+
 
