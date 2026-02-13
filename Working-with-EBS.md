@@ -87,3 +87,17 @@ sudo sh -c "echo some text has been written > /mnt/data-store/file.txt"
 
 ## Delete the file we just created in [Create and Configure file system](#create-and-configure-your-file-system)
 
+```bash
+sudo rm /mnt/data-store/file.txt
+```
+
+## Restore the EBS Snapshot
+
+If you ever wish to retrieve data stored in a snapshot, you can Restore the snapshot to a new EBS volume.
+
+### Create volume from snapshot
+
+<img width="1220" height="231" alt="image" src="https://github.com/user-attachments/assets/227b5560-b42f-44c7-b4a5-0a97e5d6802b" />
+
+
+
