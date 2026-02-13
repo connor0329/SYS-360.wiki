@@ -73,6 +73,17 @@ sudo mount /dev/sdf /mnt/data-store
 echo "/dev/sdf   /mnt/data-store ext3 defaults,noatime 1 2" | sudo tee -a /etc/fstab
 ```
 
+### On your mounted volume, create a file and add some text to it.
 
+```bash
+sudo sh -c "echo some text has been written > /mnt/data-store/file.txt"
+```
 
+## Create an EBS Snapshot
+
+<img width="1079" height="281" alt="image" src="https://github.com/user-attachments/assets/f48e480c-96da-49fd-aa0e-0c294ed7bebd" />
+
+<img width="1426" height="607" alt="image" src="https://github.com/user-attachments/assets/886ce3d2-9f75-4689-85df-58a8e3eb54fd" />
+
+## Delete the file we just created in [Create and Configure file system](#create-and-configure-your-file-system)
 
