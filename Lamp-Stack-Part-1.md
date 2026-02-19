@@ -14,5 +14,13 @@ Make sure to use your already created key pair and security group
 
 ### Connect to you instance via SSH
 
+```bash
+ssh -i "EC2 Key Pair SYS360.pem" ec2-user@3.80.82.77
+```
 
+### Perform a quick software update on your instance
+
+```bash
+sudo yum update -y
+```
 
