@@ -18,9 +18,12 @@ Make sure to use your already created key pair and security group
 ssh -i "EC2 Key Pair SYS360.pem" ec2-user@3.80.82.77
 ```
 
-### Perform a quick software update on your instance
+### Install lamp-mariadb and php repositories
+
+This step adds the necessary software repositories to your system so that Amazon Linux 2 knows where to download the correct versions of MariaDB and PHP when you install them.
 
 ```bash
-sudo yum update -y
+sudo amazon-linux-extras install -y lamp-mariadb10.2-php7.2 php7.2
 ```
 
+* Amazon Linux Extras repositories to get the latest versions of the LAMP MariaDB and PHP packages
