@@ -11,7 +11,7 @@ Refer to [[EC2 Instance]]
 
 You created a key pair last week. As long as you selected that key pair to be used in this instance you can use your private key to SSH passwordless.
 
-`ssh -i "EC2 Key Pair SYS360.pem ec2-user@54.158.20.245"`
+`ssh -i "EC2 Key Pair SYS360.pem" ec2-user@54.158.20.245`
 
 <img width="573" height="256" alt="image" src="https://github.com/user-attachments/assets/ad18e643-2b5a-482a-abdc-8a918c1d4fd0" />
 
