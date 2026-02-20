@@ -12,18 +12,75 @@ A LAMP stack is a combination of four open-source technologies — Linux, Apache
 
 Make sure to use your already created key pair and security group
 
+### Make sure your security group allows HTTP and HTTPS connections
+
+<img width="1216" height="584" alt="image" src="https://github.com/user-attachments/assets/3269c7e6-d3c1-4f61-90a6-93ae007b079f" />
+
 ### Connect to you instance via SSH
 
 ```bash
 ssh -i "EC2 Key Pair SYS360.pem" ec2-user@3.80.82.77
 ```
 
-### Install lamp-mariadb and php repositories
+### Install the latest versions of Apache web server and PHP packages
 
-This step adds the necessary software repositories to your system so that Amazon Linux 2 knows where to download the correct versions of MariaDB and PHP when you install them.
 
 ```bash
-sudo amazon-linux-extras install -y lamp-mariadb10.2-php7.2 php7.2
+sudo dnf install -y httpd wget php-fpm php-mysqli php-json php php-devel
 ```
 
-* Amazon Linux Extras repositories to get the latest versions of the LAMP MariaDB and PHP packages
+### Start the Apache web server
+
+```bash
+sudo systemctl start httpd
+sudo systemctl enable httpd
+```
+
+### Setting File Permissions
+
+To allow the ec2-user account to manipulate files in this directory, you must modify the ownership and permissions of the directory
+
+#### Add your user (in this case, ec2-user) to the apache group
+
+```bash
+sudo usermod -a -G apache ec2-user
+```
+
+#### Log out and then log back in again to pick up the new group
+
+```bash
+exit 
+groups
+```
+
+#### Change the group ownership of /var/www and its contents to the apache group
+
+```bash
+sudo chown -R ec2-user:apache /var/www
+```
+
+#### Change the directory permissions of /var/www and its subdirectories
+
+This is so we can add group write permissions and set the group ID on future subdirectories
+
+```bash
+sudo chmod 2775 /var/www && find /var/www -type d -exec sudo chmod 2775 {} \;
+```
+
+#### Recursively change the file permissions of /var/www and its subdirectories
+
+This is also so we can add group write permissions
+
+```bash
+find /var/www -type f -exec sudo chmod 0664 {} \;
+```
+
+## Test Your LAMP Server 
+
+If your server is installed and running, and your file permissions are set correctly, your ec2-user account should be able to create a PHP file in the /var/www/html directory that is available from the internet.
+
+### Create a PHP file in the Apache document root
+
+```bash
+echo "<?php phpinfo(); ?>" > /var/www/html/phpinfo.php
+```
