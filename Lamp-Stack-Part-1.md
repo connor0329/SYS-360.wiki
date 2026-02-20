@@ -84,3 +84,11 @@ If your server is installed and running, and your file permissions are set corre
 ```bash
 echo "<?php phpinfo(); ?>" > /var/www/html/phpinfo.php
 ```
+
+### In a web browser, type the URL of the file that you just created
+
+The URL is the public DNS address of your instance followed by a forward slash and the file name
+
+<img width="478" height="198" alt="image" src="https://github.com/user-attachments/assets/332b2ff8-a5dc-4cb7-9942-c2e238e485bf" />
+
+<img width="972" height="889" alt="image" src="https://github.com/user-attachments/assets/bc6ff7ae-32d3-4c3d-a211-fde41fa93713" />
