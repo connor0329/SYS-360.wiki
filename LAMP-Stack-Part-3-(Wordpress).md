@@ -59,3 +59,25 @@ exit
 ## Create and edit the wp-config.php file
 
 The `wp-config.php` file is WordPress's main configuration file that tells WordPress how to connect to your database by storing key details like the database name, username, and password. It also holds security keys and salts that help encrypt user cookies, making your site more secure.
+
+### Copy the wp-config-sample.php file to a file called wp-config.php
+
+The WordPress installation folder contains a sample configuration file called wp-config-sample.php
+
+```bash
+cp wordpress/wp-config-sample.php wordpress/wp-config.php
+```
+
+* This creates a new configuration file and keeps the original sample file intact as a backup
+
+### Edit the wp-config.php file and enter values for your installation
+
+```bash
+nano wordpress/wp-config.php
+```
+
+<img width="523" height="225" alt="image" src="https://github.com/user-attachments/assets/743ac4d2-1159-4c72-80b9-40ba0d88a839" />
+
+#### Authentication Unique Keys and Salts
+
+These KEY and SALT values provide a layer of encryption to the browser cookies that WordPress users store on their local machines. Basically, adding long, random values here makes your site more secure. You can create unique values by visiting [https://api.wordpress.org/secret-key/1.1/salt/Links to an external site.](https://api.wordpress.org/secret-key/1.1/salt/)[ Links to an external site.](https://api.wordpress.org/secret-key/1.1/salt/)to randomly generate a set of key values that you can copy and paste into your wp-config.php file.
