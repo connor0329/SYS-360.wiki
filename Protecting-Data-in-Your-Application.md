@@ -8,13 +8,13 @@ An AWS KMS (Key Management Service) key is a cryptographic key stored and manage
 
 ### Configure Key
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/954e3773-a9c2-4a40-bba7-8291819809ac" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/954e3773-a9c2-4a40-bba7-8291819809ac" />
 
 * Symmetric keys never leave AWS KMS unencrypted. The key that you create will be a 256-bit secret key
 
 ### Labels
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/356b725e-1704-4da0-a6fc-725e6baac370" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/356b725e-1704-4da0-a6fc-725e6baac370" />
 
 
 
