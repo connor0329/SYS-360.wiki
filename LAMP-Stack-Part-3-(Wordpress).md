@@ -83,3 +83,26 @@ nano wordpress/wp-config.php
 <img width="702" height="276" alt="image" src="https://github.com/user-attachments/assets/404d7ae0-0f22-4ff1-927c-1d80e7ac8e55" />
 
 These KEY and SALT values provide a layer of encryption to the browser cookies that WordPress users store on their local machines. Basically, adding long, random values here makes your site more secure. You can create unique values by visiting (https://api.wordpress.org/secret-key/1.1/salt/) to randomly generate a set of key values that you can copy and paste into your wp-config.php file.
+
+## Install your WordPress files under the Apache document root
+
+```bash
+cp -r wordpress/* /var/www/html/
+```
+
+## Allow WordPress to use permalinks
+
+WordPress permalinks need to use Apache .htaccess files to work properly, but this is not enabled by default on Amazon Linux
+
+```bash
+nano /etc/httpd/conf/httpd.conf
+```
+
+<img width="565" height="320" alt="image" src="https://github.com/user-attachments/assets/7c177f54-562d-4e1f-a7a2-c420cb0e2aa8" />
+
+
+By default, Apache ignores .htaccess files for security and performance reasons — AllowOverride All tells Apache to actually read and apply any rules written in those
+
+
+
+
