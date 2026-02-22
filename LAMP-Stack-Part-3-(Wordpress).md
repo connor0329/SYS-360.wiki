@@ -27,3 +27,18 @@ sudo service mysqld start
 ```bash
 mysql -u root -p
 ```
+
+### Create a user and password for your MySQL database
+
+```bash
+CREATE USER 'connor'@'localhost' IDENTIFIED BY 'Lacrossekid3';
+```
+
+<img width="413" height="157" alt="image" src="https://github.com/user-attachments/assets/79ac03cb-1a9c-4191-8806-22c8ec4cd43a" />
+
+
+### Create your database
+
+```bash
+CREATE DATABASE `wordpress-db`;
+```
