@@ -95,7 +95,7 @@ cp -r wordpress/* /var/www/html/
 WordPress permalinks need to use Apache .htaccess files to work properly, but this is not enabled by default on Amazon Linux
 
 ```bash
-nano /etc/httpd/conf/httpd.conf
+sudo nano /etc/httpd/conf/httpd.conf
 ```
 
 <img width="565" height="320" alt="image" src="https://github.com/user-attachments/assets/7c177f54-562d-4e1f-a7a2-c420cb0e2aa8" />
@@ -104,5 +104,18 @@ nano /etc/httpd/conf/httpd.conf
 By default, Apache ignores .htaccess files for security and performance reasons — AllowOverride All tells Apache to actually read and apply any rules written in those
 
 
+## Install the PHP graphics drawing library
+
+The PHP GD (Graphics Draw) library is a PHP extension that enables your server to create and manipulate images. WordPress uses it for things like cropping and resizing images that you upload to your site.
+
+```bash
+sudo yum install php-gd
+```
+
+## Run the WordPress installation script
+
+Enter your server's public DNS as URL
+
+<img width="733" height="773" alt="image" src="https://github.com/user-attachments/assets/6f1b6f7f-6fe9-41ff-8a22-535480a38ae3" />
 
 
