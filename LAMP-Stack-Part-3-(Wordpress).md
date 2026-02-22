@@ -80,4 +80,6 @@ nano wordpress/wp-config.php
 
 #### Authentication Unique Keys and Salts
 
+<img width="702" height="276" alt="image" src="https://github.com/user-attachments/assets/404d7ae0-0f22-4ff1-927c-1d80e7ac8e55" />
+
 These KEY and SALT values provide a layer of encryption to the browser cookies that WordPress users store on their local machines. Basically, adding long, random values here makes your site more secure. You can create unique values by visiting (https://api.wordpress.org/secret-key/1.1/salt/) to randomly generate a set of key values that you can copy and paste into your wp-config.php file.
