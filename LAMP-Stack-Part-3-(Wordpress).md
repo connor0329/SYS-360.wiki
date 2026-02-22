@@ -42,3 +42,20 @@ CREATE USER 'connor'@'localhost' IDENTIFIED BY 'Lacrossekid3';
 ```bash
 CREATE DATABASE `wordpress-db`;
 ```
+
+### Grant full privileges for your database to the WordPress user that you created earlier
+
+```bash
+GRANT ALL PRIVILEGES ON `wordpress-db`.* TO "connor"@"localhost";
+```
+
+### Flush the database privileges to pick up all of your changes.
+
+```bash
+FLUSH PRIVILEGES;
+exit
+```
+
+## Create and edit the wp-config.php file
+
+The `wp-config.php` file is WordPress's main configuration file that tells WordPress how to connect to your database by storing key details like the database name, username, and password. It also holds security keys and salts that help encrypt user cookies, making your site more secure.
