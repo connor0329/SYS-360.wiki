@@ -146,8 +146,39 @@ EC2 > Instances > LabInstance > Storage > Block Devices > click the link
 
 <img width="1226" height="212" alt="image" src="https://github.com/user-attachments/assets/8c18fdce-d79c-4bc2-8613-c25d40d46818" />
 
+#### Volume settings 
 
+<img width="821" height="148" alt="image" src="https://github.com/user-attachments/assets/6eb90acd-4b86-4aec-8728-2254ffdaeaa7" />
 
+### Label the Volumes
+
+Elastic Box Store > Volumes
+
+<img width="1220" height="183" alt="image" src="https://github.com/user-attachments/assets/b0e710ea-cc2d-45dc-bf44-5abd638d1262" />
+
+### Swap the root volume that the EC2 instance uses
+
+#### Old Volume
+
+<img width="1221" height="393" alt="image" src="https://github.com/user-attachments/assets/eac2e1b3-9a55-4115-8323-b6d2cf8fbfc0" />
+
+#### New Volume
+
+<img width="1226" height="227" alt="image" src="https://github.com/user-attachments/assets/adefa1b0-9bd7-4c8b-9165-272ffb80dd98" />
+
+<img width="1443" height="534" alt="image" src="https://github.com/user-attachments/assets/8b23d622-fcf7-4afa-aad8-d01e91245858" />
+
+## Disabling the encryption key and observing the effects
+
+### Disable the AWS KMS key that you used to encrypt the S3 object and EBS volume
+
+KMS > Customer Managed Keys
+
+<img width="1177" height="233" alt="image" src="https://github.com/user-attachments/assets/9b7cfc35-fb02-4e35-af87-a373ee19034b" />
+
+### Try to start the EC2 instance
+
+It will quickly fail to start and the instance state will change from Pending to Stopped again
 
 
 
