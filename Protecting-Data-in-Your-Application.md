@@ -88,7 +88,18 @@ Access to the object is now granted to the public internet (through the object U
 
 ## Attempting signed access to the encrypted object
 
-S3 > click the bucket link > Objects 
+S3 > click the bucket link > Objects > clock.png > Open
+
+### Take a look at the URL
+
+`https://c195072a5007712l13906611t1w54399062655-imagebucket-aln2akt6hq2p.s3.us-east-1.amazonaws.com/Clock%20667x448.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAX5KC6HD6DOYGTMIL%2F20260223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260223T003341Z&X-Amz-Expires=300&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEAkaCXVzLWVhc3QtMSJHMEUCIEFc1hujtpelfaTit5qfnXqV0YsaGlMhaSDgsTh5iDWPAiEA7aa6gzDwV%2B%2BC%2Fuwc7hdxYRX45uixbfOlbVWsuGYiLfAq%2FgII0v%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARABGgw1NDM5OTA2MjY1NTYiDLqg8120dfuU6E8oFCrSAt4ewpnZVioy%2BR4F%2BLPyzqkKEkBRRrNCovRLxNULKO82Be1DLzcWVfsHyYiVG69ivKXkZi5aCVvJJVRaz2yMlRlM4E05V6538eZOvWWQvJlnfPm6AvOtZJ6U7ZZ1R1bd0N5tzELPiqjjLf%2BD3pNm8nqFXc3LffcV1CFUeTweT8A7V0YuOmPvXfuIe%2B3SeQrKq6tKO9XNFljiKF%2FxONLFhNrMNocKay2PWSJSNA4vuiztORSuWoiMOB8dzelskX7OprxHP8U0Eg0pyHPWTe5thSZO%2FCYHmLZc3eMjOzNWk0zFdvJsNSkikbzDjX0Aqh5JSRiE1c1VjZkEdN7E5enioMqt6P72erU5sUe8YyzB6GCvmGFfTxDOUgTL2kLVt3Muk3A%2FqX97vFK3j2w0e%2BELXVmYn5qXB%2BhWbE3ISj4%2BwrC4KW4DxR%2BrKWNRxys%2FE7qNhDDpMK%2Bf7swGOocCUSMN4Ho79mSVpYp9EdMepwovaeV5SGnl4ZruKpeQEz7LAESvxRNKkO%2FKdzVig7b11c5L0vpI15IlUAqvu78HB32eME%2BmVdPXeXmbBfzis%2BrtA%2F%2Bj2ukZ%2FEeGYWxMYTDOe80stkGLnCHg91Dd6Si8DrX1yolu2F60lxNuOzfwIkHnuXc6IENLLkH6okvkWkbgGf5CHNRY%2FLwR9E4FzWoq5jpiH3m0YC70RaEUxM6YCHAjUw7AMEs7OjpavzMmCQjYiKeBsWeKXweShQjJStq%2F0gwO%2B0pVzBPDOzErFtxLN4JJAtlNrwWofS5GE1f3Ae%2BdDmSmqIlMwI2fZHG4PKw8Xd3Yqv1C0X8%3D&X-Amz-Signature=79f8e841afc4e9292c43cc9873033860ac5ab5a3d810e2287005be5b256cea5e&X-Amz-SignedHeaders=host&response-content-disposition=inline`
+
+### Process
+
+<img width="1009" height="637" alt="image" src="https://github.com/user-attachments/assets/848dcc98-8782-418a-928c-777bb00f43de" />
+
+
+
 
 
 
