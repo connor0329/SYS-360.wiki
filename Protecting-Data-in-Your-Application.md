@@ -117,6 +117,34 @@ Search > CloudTrail > Event History
 
 ### Analyze the GenerateDataKey event
 
+Analysis: This event was generated when you requested to upload the clock.png file to Amazon S3. Your action prompted AWS KMS to generate a new data key. If you go to the AWS KMS console and look at the key ID of the AWS KMS key that you created in task 1, you will find that it matches the keyId in the event record. Notice also that the event specifies the ARN of the object that Amazon S3 planned to encrypt with the data key, after it received the data key from AWS KMS. The event details also list the identity (principleId) of the user or role who made the request.
+
+### Analyze the Decrypt event
+
+his event was generated when you successfully opened the clock.png file from the Amazon S3 console. Notice that the record again details who made the request, which AWS KMS key provided the unencrypted data key back to Amazon S3, and which S3 object was decrypted with the plaintext data key.
+
+## Encrypting the root volume of an existing EC2 instance
+
+### Process
+
+<img width="757" height="598" alt="image" src="https://github.com/user-attachments/assets/fc94ae56-c905-4605-83c5-93eb7d5b1057" />
+
+
+### Create a snapshot of the root EBS volume of the existing EC2 instance
+
+* Stop the instance 
+
+EC2 > Instances > LabInstance > Storage > Block Devices > click the link
+
+<img width="1227" height="406" alt="image" src="https://github.com/user-attachments/assets/71fe35c8-bb64-456a-b9e9-e83a30d5e76b" />
+
+<img width="1444" height="674" alt="image" src="https://github.com/user-attachments/assets/4680f05c-83b3-4bab-8ef1-8b0d08770231" />
+
+### Create an encrypted volume from the unencrypted snapshot
+
+<img width="235" height="782" alt="image" src="https://github.com/user-attachments/assets/dca33c75-9896-4648-bac3-ff0ba821043a" />
+
+<img width="1226" height="212" alt="image" src="https://github.com/user-attachments/assets/8c18fdce-d79c-4bc2-8613-c25d40d46818" />
 
 
 
