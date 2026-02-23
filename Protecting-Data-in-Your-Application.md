@@ -49,3 +49,8 @@ Also voclabs
 
 
 
+### Process
+
+<img width="1094" height="508" alt="image" src="https://github.com/user-attachments/assets/0a436ccc-b658-4e98-ada8-0c11bf0e7a2a" />
+
+
