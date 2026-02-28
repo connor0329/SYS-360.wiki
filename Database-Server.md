@@ -45,7 +45,7 @@ An RDS DB instance is simply a managed database running in the cloud that AWS ha
 
 #### Engine options 
 
-<img width="1425" height="409" alt="image" src="https://github.com/user-attachments/assets/012c50ad-8cc8-4953-9dc6-a079bf0c0b22" />
+<img width="1421" height="677" alt="image" src="https://github.com/user-attachments/assets/42b43a55-9331-4512-9dbd-80718b562d99" />
 
 #### Templates
 
@@ -53,6 +53,35 @@ An RDS DB instance is simply a managed database running in the cloud that AWS ha
 
 #### Settings
 
+<img width="1424" height="654" alt="image" src="https://github.com/user-attachments/assets/54412946-c713-41c2-a9f6-710a5f610c8e" />
+
+#### Instance Configuration
+
+<img width="1420" height="403" alt="image" src="https://github.com/user-attachments/assets/aee52588-d0ac-4b19-91a0-29dacefabe55" />
+
+Burstable classes are instance types that provide a baseline level of CPU performance but can temporarily "burst" to higher performance when needed, making them cost-effective for workloads that don't need full CPU power all the time.
+
+#### Storage
+
+<img width="1408" height="560" alt="image" src="https://github.com/user-attachments/assets/f317addb-b0d7-4968-87d3-633bc0349017" />
+
+#### Connectivity
+
+<img width="1031" height="521" alt="image" src="https://github.com/user-attachments/assets/4393c2f4-9679-4745-8b8a-a13c18d05090" />
+
+#### Monitoring 
+
+<img width="1293" height="519" alt="image" src="https://github.com/user-attachments/assets/8e4fefbf-ef7a-4d19-bdc8-afd055c12a81" />
+
+Unchecked
+
+### Copy the Endpoint field with Connection and Security within the newly created RDS DB Instance
+
+Select the link (newly created instance) > Connectivity and Security
+
+<img width="1214" height="655" alt="image" src="https://github.com/user-attachments/assets/dd8a8489-9e99-4fd7-85ad-8cbf0c96f7b0" />
+
+## Interact with you Database
 
 
 
