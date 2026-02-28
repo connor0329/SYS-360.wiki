@@ -22,4 +22,4 @@
 
 # Week 6
 [[Database Server]]   
-[[]]
+[[DynamoDB]]
