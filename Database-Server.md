@@ -6,7 +6,7 @@ Before starting this lab, there is already an EC2 instance (web server) running 
 
 ### Locating
 
-Search > VPC > Security Groups 
+Search > VPC > Security Groups (left nav panel)
 
 A VPC (Virtual Private Cloud) is your own isolated section of the AWS cloud where you can launch resources like EC2 instances and RDS databases. It acts as a private network that you control, defining how resources communicate with each other and the internet.
 
@@ -20,7 +20,7 @@ A VPC (Virtual Private Cloud) is your own isolated section of the AWS cloud wher
 
 ## Create a DB Subnet Group 
 
-Search > RDS > Subnet Groups
+Search > Aurora and RDS > Subnet Groups
 
 A DB subnet group is a collection of subnets across multiple Availability Zones that tells RDS where it's allowed to place your database instances. In this lab, we're using it to designate two private subnets in different Availability Zones so RDS can deploy our Multi-AZ MySQL database across them
 
@@ -31,6 +31,28 @@ A DB subnet group is a collection of subnets across multiple Availability Zones 
 #### Add subnets 
 
 <img width="1420" height="578" alt="image" src="https://github.com/user-attachments/assets/9524ee1e-74c9-4f56-b757-f15d1e4c7985" />
+
+
+## Create an Amazon RDS DB Instance
+
+Search > Aurora and RDS > Databases (left nav panel)
+
+An RDS DB instance is simply a managed database running in the cloud that AWS handles for you, taking care of things like hardware, setup, and maintenance. In this lab, we're launching a MySQL RDS instance inside our Lab VPC so our web application has a database to store and retrieve contact information from.
+
+### Creation of RDS DB Instance 
+
+<img width="1425" height="156" alt="image" src="https://github.com/user-attachments/assets/2128cbb6-f798-4456-9266-4e9ae61b97da" />
+
+#### Engine options 
+
+<img width="1425" height="409" alt="image" src="https://github.com/user-attachments/assets/012c50ad-8cc8-4953-9dc6-a079bf0c0b22" />
+
+#### Templates
+
+<img width="1423" height="154" alt="image" src="https://github.com/user-attachments/assets/9d16970f-957b-43df-81b3-c5ec15d2363f" />
+
+#### Settings
+
 
 
 
