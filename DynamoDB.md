@@ -32,3 +32,19 @@ Click music (link for table) > Explore Table Items > Items returned > Create ite
 <img width="1025" height="248" alt="image" src="https://github.com/user-attachments/assets/55bfc6e8-d3c4-427f-aa66-f89d3f21228d" />
 
 ## Query Data
+
+<img width="896" height="460" alt="image" src="https://github.com/user-attachments/assets/9a31ad32-8e3d-4147-9169-50e9be3cf22d" />
+
+<img width="890" height="229" alt="image" src="https://github.com/user-attachments/assets/71f7ff0a-12c3-4c5b-9ed7-f9b322670814" />
+
+## Create a Global Security Index 
+
+DynamoDB > Tables > Music > Indexes
+
+A Global Secondary Index (GSI) lets you query a DynamoDB table using a different attribute than the one you originally set as the partition key. In this lab, we're creating one on AlbumTitle so we can search for songs by album instead of only by Artist
+
+### Creation of Index 
+
+<img width="1289" height="447" alt="image" src="https://github.com/user-attachments/assets/efb2fdd9-0a99-4866-acc3-2647a8a070b5" />
+
+
