@@ -29,6 +29,6 @@ Click music (link for table) > Explore Table Items > Items returned > Create ite
 
 ### Values for each Attribute
 
-<img width="805" height="44" alt="image" src="https://github.com/user-attachments/assets/4cf3757f-0940-4537-a153-9f509c52ec35" />
+<img width="1025" height="248" alt="image" src="https://github.com/user-attachments/assets/55bfc6e8-d3c4-427f-aa66-f89d3f21228d" />
 
 ## Query Data
