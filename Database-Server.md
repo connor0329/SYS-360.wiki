@@ -83,6 +83,13 @@ Select the link (newly created instance) > Connectivity and Security
 
 ## Interact with you Database
 
+Access the webserver via AWS details and copy the IP
+
+<img width="1142" height="392" alt="image" src="https://github.com/user-attachments/assets/38b05184-660a-4b96-86e9-43e5f37b55c8" />
+
+* Select the RDS link at the top
+
+### Filling out the RDS fields
 
 
 
