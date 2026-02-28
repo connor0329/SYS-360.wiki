@@ -91,5 +91,11 @@ Access the webserver via AWS details and copy the IP
 
 ### Filling out the RDS fields
 
+<img width="1082" height="227" alt="image" src="https://github.com/user-attachments/assets/351e89ee-11e8-4ea7-a28c-bde5fbaf8b02" />
 
+### What it returns
+
+<img width="670" height="205" alt="image" src="https://github.com/user-attachments/assets/acb40317-9e0e-49ff-9274-4e836a084a76" />
+
+The address book is a simple web application running on the EC2 web server that lets you create, edit, and delete contacts. It's being used in this lab purely as a way to test that our RDS database is working correctly — every time you add or change a contact, that data is being written to and read from the MySQL database we set up.
 
