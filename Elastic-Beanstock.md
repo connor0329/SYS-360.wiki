@@ -24,4 +24,8 @@ Search > Elastic Beanstock
 
 You should see that it displays an HTTP Status 404 - Not Found message, because this application server doesn't have an application running on it yet
 
+## Deploy a sample application to Elastic Beanstalk
+
+I'm using this link https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/samples/tomcat.zip
+
 
