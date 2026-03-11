@@ -23,3 +23,6 @@
 # Week 6
 [[Database Server]]   
 [[DynamoDB]]
+
+# Week 7 
+[[Elastic Beanstock]]
