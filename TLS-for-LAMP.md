@@ -39,8 +39,8 @@ Do this for the Options:
 * Burlington
 * Champlain
 * ITS
-* <Yourname>
-* <Yourname>@mymail.champlain.edu
+* Yourname
+* Yourname@mymail.champlain.edu
 
 
 
