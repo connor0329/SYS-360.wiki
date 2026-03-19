@@ -42,6 +42,30 @@ Do this for the Options:
 * Yourname
 * Yourname@mymail.champlain.edu
 
+### What this does 
+
+This generates a new file `localhost.crt` in the `/etc/pki/tls/certs/` directory. The specified file name matches the default that is assigned in the SSLCertificateFile directive in `/etc/httpd/conf.d/ssl.conf`. This file contains both a self-signed certificate and the certificate's private key.
+
+## Restart Apache
+
+```bash
+sudo systemctl restart httpd
+```
+
+## Test Connection
+
+`https://LAMP_IP_Address`
+
+<img width="1452" height="890" alt="image" src="https://github.com/user-attachments/assets/91a03bd4-be11-48ab-bb87-b1f5b9bb05c6" />
+
+
+## Test and Harden your TLS Server
+
+Using this link [Qualys SSL Lab](https://www.ssllabs.com/ssltest/) paste your public DNS for a grade on your TLS Server
+
+### 
+
+
 
 
 
