@@ -61,11 +61,55 @@ sudo systemctl restart httpd
 
 ## Test and Harden your TLS Server
 
-Using this link [Qualys SSL Lab](https://www.ssllabs.com/ssltest/) paste your public DNS for a grade on your TLS Server
+Using this link [Qualys SSL Lab](https://www.ssllabs.com/ssltest/) paste your **public DNS** of your LAMP Stack for a grade on your TLS Server
 
-### 
+<img width="1193" height="876" alt="image" src="https://github.com/user-attachments/assets/15837ae8-d04e-4e12-a884-35ea088a705e" />
+
+There is a lot of information provided 
 
 
+### Future Proof TLS 
 
+```bash 
+nano etc/httpd/conf.d/ssl.conf
+```
+
+<img width="521" height="101" alt="image" src="https://github.com/user-attachments/assets/2924cfa6-ecc9-4a4c-b82e-131c4dff210b" />
+
+This directive explicitly disables SSL versions 2 and 3, as well as TLS versions 1.0 and 1.1. The server now refuses to accept encrypted connections with clients using anything except TLS 1.2 or TLS 1.3.
+
+
+### Modify the list of allowed ciphers 
+
+Allowed ciphers are the specific encryption algorithms that the server is permitted to use when negotiating a secure TLS connection with a client
+
+```bash
+nano /etc/httpd/conf.d/ssl.conf
+```
+
+<img width="549" height="113" alt="image" src="https://github.com/user-attachments/assets/769773c6-e1a6-48db-8a0f-cc64608cef4c" />
+
+Commenting out the existing SSLCipherSuite line disables the default cipher settings so you can replace them with your own explicit, more secure list of ciphers.
+
+#### Use your own cipher suite
+
+```bash
+yum list installed | grep httpd 
+yum list installed | grep openssl
+```
+
+Use the values returned by both of the commands enter said values into [Mozilla SSL Configuration Generator](https://ssl-config.mozilla.org/)
+
+<img width="786" height="904" alt="image" src="https://github.com/user-attachments/assets/97b771b5-b7a7-4231-ba85-2a18ed1541a5" />
+
+#### Adding the new ciphersuite
+
+<img width="1462" height="136" alt="image" src="https://github.com/user-attachments/assets/5de20c83-85a9-454f-b041-52f780af11e5" />
+
+#### Restart Apache
+
+```bash
+sudo systemctl restart httpd
+```
 
 
