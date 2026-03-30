@@ -7,3 +7,23 @@
 **A CloudTrail Trail** is a specific configuration you create that defines where and how those recorded events are stored — essentially a rule that says "capture these events and deliver them to this S3 bucket (and optionally CloudWatch Logs)."    
 
 **CloudTrail Logs** are the actual JSON log files that get delivered to your S3 bucket by a trail, containing the detailed event records (timestamps, user identity, source IP, API call made, request/response details, etc.).
+
+### Creation of the CloudTrail
+
+Search > CloudTrail > Trails > Create Trail
+
+#### Tail attributes
+
+<img width="1080" height="549" alt="image" src="https://github.com/user-attachments/assets/0e3d1fb5-ce05-4708-be53-31dddb055c95" />
+
+<img width="1072" height="436" alt="image" src="https://github.com/user-attachments/assets/ae56946d-e5f7-4490-ac66-3c47a010cffb" />
+
+#### Log Events
+
+<img width="1085" height="570" alt="image" src="https://github.com/user-attachments/assets/07d8cbe8-6376-4d48-b5c5-2816fa41e45e" />
+
+
+
+
+
+
