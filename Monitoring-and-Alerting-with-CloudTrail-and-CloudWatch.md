@@ -23,7 +23,27 @@ Search > CloudTrail > Trails > Create Trail
 <img width="1085" height="570" alt="image" src="https://github.com/user-attachments/assets/07d8cbe8-6376-4d48-b5c5-2816fa41e45e" />
 
 
+## Creating an SNS topic and subscribing to it
 
+Amazon SNS is a fully managed messaging service for both application-to-application (A2A) and application-to-person (A2P) communication. The A2P functionality provides the ability to send messages to users at scale through SMS, mobile push, and email
+
+### Creation
+
+Search > Simple Notification Service > Create Topic
+
+#### Details
+
+<img width="1310" height="363" alt="image" src="https://github.com/user-attachments/assets/9f6db1eb-007f-4ce1-92fe-43d48c905f8f" />
+
+#### Access Policy 
+
+<img width="1297" height="498" alt="image" src="https://github.com/user-attachments/assets/a87a56c3-3db0-41ef-b194-d01a787070c6" />
+
+### Create an email subscription to the SNS topic
+
+**Create Subscription**
+
+<img width="1315" height="349" alt="image" src="https://github.com/user-attachments/assets/7af02dbc-e76a-49bf-ac92-7d9ec6a3bbfb" />
 
 
 
