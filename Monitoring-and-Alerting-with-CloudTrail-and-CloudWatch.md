@@ -45,5 +45,31 @@ Search > Simple Notification Service > Create Topic
 
 <img width="1315" height="349" alt="image" src="https://github.com/user-attachments/assets/7af02dbc-e76a-49bf-ac92-7d9ec6a3bbfb" />
 
+## Creating an EventBridge rule to monitor security groups
+
+Search > Amazon EventBridge > Create rule (EventBridge Rule with event pattern)
+
+The rule will notice whenever inbound rule changes are made to a new or existing security group in the same Region in your AWS account. Whenever the rule conditions are met, the rule will publish a message to the SNS topic that you created.
+
+### Configure 
+
+<img width="1156" height="641" alt="image" src="https://github.com/user-attachments/assets/3a84d121-f17b-4ef9-8dcc-c3dddd4598e5" />
+
+### Build
+
+#### Triggering Events
+
+Select Triggering Events > Event Pattern
+
+<img width="1147" height="576" alt="image" src="https://github.com/user-attachments/assets/8e6ad20e-437e-41a3-b424-b4dcc4c6ae3f" />
+
+#### Targets 
+
+Drag and drop SNS Topic into Targets
+
+<img width="1159" height="263" alt="image" src="https://github.com/user-attachments/assets/c5d8ea2a-f0af-4eab-85eb-6d1da794f7c4" />
+
+##### Input Transformation
+
 
 
